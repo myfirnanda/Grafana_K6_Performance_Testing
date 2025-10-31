@@ -1,0 +1,5 @@
+run "k6 run <FILE_PATH>" in terminal to execute the test.
+
+Make sure you have k6 installed and properly set up in your environment, by following the instructions at https://k6.io/docs/getting-started/installation/.
+
+Or just type "winget install k6 --source winget" in Windows Terminal to install k6 on Windows.
